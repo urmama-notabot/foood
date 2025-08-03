@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><title>Kung Pao Chicken</title><link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header><h1>Kung Pao Chicken</h1><a href="../index.html">← Back</a></header>
+  <img src="../images/kungpao.jpg" alt="Kung Pao Chicken">
+  <h2>Ingredients</h2>
+  <ul>
+    <li>300‑400 g chicken thigh or breast</li>
+    <li>1 Tbsp soy sauce, 1 Tbsp cooking wine, 1 Tbsp corn starch (marinade)</li>
+    <li>15 dried chilies, 1 tsp Sichuan peppercorns, garlic, ginger, peanuts, green onions</li>
+    <li>Sauce: soy sauce, brown sugar, vinegar, sesame oil</li>
+  </ul>
+  <h2>Instructions</h2>
+  <ol>
+    <li>Marinate chicken with soy, wine, starch for 10 minutes.</li>
+    <li>Fry chicken until golden; set aside.</li>
+    <li>Sauté peppercorn, dried chilies, garlic, ginger in oil.</li>
+    <li>Add chicken back with sauce ingredients; stir until sauce thickens.</li>
+    <li>Finish with peanuts and green onion. Serve hot.</li>
+  </ol>
+  <p>Inspired by classic Sichuan‑style Kung Pao Chicken recipe. :contentReference[oaicite:1]{index=1}</p>
+</body>
+</html>
